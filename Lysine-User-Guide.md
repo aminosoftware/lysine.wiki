@@ -13,7 +13,15 @@ Lysine is an SSIS (SQL Server Integration Services) custom component that enable
 
 ## System Requirements
 
-Lysine requires SQL Server Integration Services 2005/2008
+Lysine requires SQL Server Integration Services and currently supports MSSQL 2012-2016 with the current release with older versions available in releases prior to Build #20
+
+Below is the mapping for Visual Studio requirements in order to use Lysine at design time in your SSIS package.
+
+* SQL Server 2005 - Visual Studio 2005 (BIDS)
+* SQL Server 2008 and 2008R2 - Visual Studio 2008 (BIDS)
+* SQL Server 2012 - Visual Studio 2010 (SSDT, available on SQL Server installation media or Visual Studio 2012 (SSDT-BI, available as a separate download)
+* SQL Server 2014 - Visual Studio 2013 (SSDT-BI, available as a separate download)
+* SQL Server 2016 - Visual Studio 2015 (SSDT, available as a separate download and incorporates database projects as well)
 
 ## Connection Manager
 
