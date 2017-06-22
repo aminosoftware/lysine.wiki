@@ -1,13 +1,4 @@
-# Lysine User Guide
-
-*   [Overview](#overview)
-*   [System Requirements](#system-requirements)
-*   [Installation](#installation)
-*   [Connection Manager](#connection-manager)
-     *   [Creating a Layout](#creating-a-layout)
-*   [Source Component](#source-component)
-
-## Overview
+# Overview
 
 Lysine is an SSIS (SQL Server Integration Services) custom component that enables the inline conversion from EBCDIC (including redefines and packed decimal fields) into an ASCII byte stream to use within the pipeline in your SSIS package. It does this from reading a from an EBCDIC file on the file system.
 
