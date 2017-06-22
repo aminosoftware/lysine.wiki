@@ -31,3 +31,7 @@ Layout is where you will define the structure of your file using the add column 
 ### Preview Tab
 <img src="https://github.com/aminosoftware/lysine/raw/master/PreviewTab.png" width="450">
 Preview allows you to apply the layout to the input file and see the results without having to create the rest of your solution.  Use the Generate button to begin processing the file but keep in mind the number of rows to display may affect performance.
+
+### License Tab
+<img src="https://github.com/aminosoftware/lysine/raw/master/LicenseTab.png" width="450">
+The License Tab is a tool for applying your license key value after purchase. 
