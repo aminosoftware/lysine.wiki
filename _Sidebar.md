@@ -1,5 +1,4 @@
  *   [Overview](#overview)
- *   [System Requirements](#requirements)
  *   [System Requirements](#system-requirements)
  *   [Installation](#installation)
  *   [Connection Manager](#connection-manager)
