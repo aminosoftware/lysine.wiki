@@ -1,0 +1,1 @@
+Lysine has a single installation package that should configure your SQL Server instance and development environment to allow you to use the Connection Manager and Source Component in your SSIS packages.
