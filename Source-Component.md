@@ -1,0 +1,3 @@
+### Source Component
+> <img src="https://github.com/aminosoftware/lysine/raw/master/SourceComponent.png" width="450">
+The Source Component is the starting point in your SSIS package.  You will need to specify a Connection Manager that you have previously added that contains a layout definition and source file.  Then you can use the 'Refresh' button to generate the outputs which will then be mapped in your package using the line connections like other SSIS components.
