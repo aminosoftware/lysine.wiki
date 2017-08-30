@@ -1,5 +1,7 @@
 ### Layout Tab
-> <img src="https://github.com/aminosoftware/lysine/raw/master/LayoutTab.png" width="450">
+
+<img src="https://github.com/aminosoftware/lysine/raw/master/LayoutTab.png" width="450">
+
 The Layout Tab is for creating your file definition. 
 
 The quickest way to define your layout is to import the result from our copybook parser using the import toolbar button.  Contact support if you would like more information about using our copybook parser.
