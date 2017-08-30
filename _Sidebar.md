@@ -1,6 +1,6 @@
  *   [Overview](#overview)
  *   [System Requirements](#System-Requirements)
  *   [Installation](#Installation)
- *   [Connection Manager](#connection-manager)
+ *   [Connection Manager](#Connection-Manager)
       *   [Creating a Layout](#creating-a-layout)
  *   [Source Component](#source-component)
