@@ -1,7 +1,7 @@
 
-Lysine is an SSIS component and although SQL 2016 (64 bit) is our preferred platform we currently support SQL 2012, SQL 2014 and SQL 2016.
+Lysine runs on Microsoft SQL Server SSIS and we currently support SQL 2016 or higher.  
 
 
 
 ***
-*Custom packages are available for SQL 2005 and SQL 2008 if needed.  
+*Custom packages are available for SQL 2005, 2008, and 2012 if needed.  
